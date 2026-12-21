@@ -1,6 +1,6 @@
 name: First Project
 
-on: push
+on: workflow_dispatch
 
 jobs:
     wish: 
@@ -11,4 +11,16 @@ jobs:
               run : echo "Hello world"
 
             - name: Print date
-              run : echo date
+              run : echo $(date)
+
+            - name: Print Bye students
+              run : echo "Bye Students"
+
+            - name: Create demo folder
+              run : mkdir demo
+
+            - name: Print dir
+              run : ls -ltr
+            
+
+            
