@@ -1,0 +1,14 @@
+name: First Project
+
+on: push
+
+jobs:
+    wish: 
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Print Hello world
+              run : echo "Hello world"
+
+            - name: Print date
+              run : echo date
