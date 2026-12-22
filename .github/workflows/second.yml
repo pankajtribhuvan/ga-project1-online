@@ -9,4 +9,14 @@ jobs:
         steps:
             -   name : Print Name
                 run : echo "Hello world"
+            
+            -   name: Git Clone on runner Machine
+                run : |
+                        echo "github.repository"
+                        echo ${{github.repository}}
+                        git clone https://github.com/pankajtribhuvan/${{github.repository}}.git
+            
+            -   name: list content
+                run : ls -l
+
 
