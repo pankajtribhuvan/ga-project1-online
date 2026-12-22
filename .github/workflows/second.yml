@@ -1,0 +1,12 @@
+name: Second workflow
+
+on: push
+
+jobs:
+    demo:
+        runs-on : ubuntu-latest
+
+        steps:
+            -   name : Print Name
+                run : echo "Hello world"
+
