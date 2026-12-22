@@ -12,9 +12,8 @@ jobs:
             
             -   name: Git Clone on runner Machine
                 run : |
-                        echo "github.repository"
                         echo ${{github.repository}}
-                        git clone https://github.com/pankajtribhuvan/${{github.repository}}.git
+                        git clone https://github.com/${{github.repository}}.git
             
             -   name: list content
                 run : ls -l
